@@ -62,3 +62,4 @@ Spend ten minutes in the capture settings before your first real screenshot. Bin
 Picpick Professional 7 is a product of its respective vendor, and Windows is a trademark of Microsoft. Screen capture behavior depends on display scaling and the Windows version in use.
 
 <!-- m:4309271454 -->
+
